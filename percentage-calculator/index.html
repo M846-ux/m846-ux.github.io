@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Percentage Calculator - Free &amp; Private</title>
+<meta name="description" content="Free online percentage calculator. Fast, private and mobile friendly - works in your browser with no sign-up.">
+<meta name="keywords" content="percentage, calculator, discount">
+<meta property="og:title" content="Percentage Calculator - Free &amp; Private">
+<meta property="og:description" content="Free online percentage calculator. Fast, private and mobile friendly - works in your browser with no sign-up.">
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Percentage Calculator - Free & Private", "description": "Free online percentage calculator. Fast, private and mobile friendly - works in your browser with no sign-up.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this tool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is completely free to use, with no account and no installation needed."}}, {"@type": "Question", "name": "Does it work on mobile?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The page is responsive and works on phones, tablets and desktop browsers."}}, {"@type": "Question", "name": "Is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All processing happens on your own device and nothing is uploaded to a server."}}, {"@type": "Question", "name": "Is this tool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is completely free to use, with no account and no installation needed."}}, {"@type": "Question", "name": "Does it work on mobile?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The page is responsive and works on phones, tablets and desktop browsers."}}, {"@type": "Question", "name": "Is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All processing happens on your own device and nothing is uploaded to a server."}}]}</script>
+
+<style>header{background:linear-gradient(135deg,#1d3b8f,#3a6df0)}button{background:#3a6df0}button.alt{color:#1d3b8f}</style>
+</head>
+<body>
+<header><h1>Percentage Calculator</h1><p>A free percentage calculator you can use instantly on any device. Nothing is uploaded - your data stays with you. It is designed to be simple, quick and accessible for everyone. It is designed to be simple, quick and accessible for everyone.</p></header>
+<main>
+<div class="card"><h3>What is X% of Y?</h3><div class="row"><input id="a1" type="number" value="15"><span>% of</span><input id="b1" type="number" value="200"><b id="o1"></b></div>
+<h3>X is what % of Y?</h3><div class="row"><input id="a2" type="number" value="30"><span>of</span><input id="b2" type="number" value="120"><b id="o2"></b></div>
+<h3>% change from X to Y</h3><div class="row"><input id="a3" type="number" value="80"><span>to</span><input id="b3" type="number" value="100"><b id="o3"></b></div></div>
+<!-- AD_SLOT: ad code is added ONLY after the owner approves and an ad network accepts the site -->
+<div class="ad-slot" id="ad-slot"></div>
+<section><h2>How to use</h2><ol><li>Pick the question type.</li><li>Type the two numbers.</li><li>Read the answer instantly.</li></ol></section>
+<section class="faq"><h2>Frequently asked questions</h2><dl><dt>Is this tool free?</dt><dd>Yes. It is completely free to use, with no account and no installation needed.</dd><dt>Does it work on mobile?</dt><dd>Yes. The page is responsive and works on phones, tablets and desktop browsers.</dd><dt>Is my data private?</dt><dd>Yes. All processing happens on your own device and nothing is uploaded to a server.</dd><dt>Is this tool free?</dt><dd>Yes. It is completely free to use, with no account and no installation needed.</dd><dt>Does it work on mobile?</dt><dd>Yes. The page is responsive and works on phones, tablets and desktop browsers.</dd><dt>Is my data private?</dt><dd>Yes. All processing happens on your own device and nothing is uploaded to a server.</dd></dl></section>
+
+</main>
+<footer><a href="about.html">About</a> &middot; <a href="privacy.html">Privacy</a> &middot; &copy; 2026</footer>
+<script>(function(){
+var $=function(i){return parseFloat(document.getElementById(i).value)||0};function o(i,v){document.getElementById(i).textContent='= '+v}
+function r(x){return Math.round(x*10000)/10000}
+function u(){o('o1',r($('a1')*$('b1')/100));o('o2',$('b2')?r($('a2')/$('b2')*100)+'%':'-');
+o('o3',$('a3')?r(($('b3')-$('a3'))/Math.abs($('a3'))*100)+'%':'-')}
+document.querySelectorAll('input').forEach(function(e){e.addEventListener('input',u)});u();
+})();</script>
+</body>
+</html>
