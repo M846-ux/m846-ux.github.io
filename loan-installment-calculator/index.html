@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loan &amp; Installment Calculator - Free &amp; Private</title>
+<meta name="description" content="Free online loan &amp; installment calculator. Fast, private and mobile friendly - works in your browser with no sign-up.">
+<meta name="keywords" content="loan, calculator, installment">
+<meta property="og:title" content="Loan &amp; Installment Calculator - Free &amp; Private">
+<meta property="og:description" content="Free online loan &amp; installment calculator. Fast, private and mobile friendly - works in your browser with no sign-up.">
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Loan & Installment Calculator - Free & Private", "description": "Free online loan & installment calculator. Fast, private and mobile friendly - works in your browser with no sign-up.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this tool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is completely free to use, with no account and no installation needed."}}, {"@type": "Question", "name": "Does it work on mobile?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The page is responsive and works on phones, tablets and desktop browsers."}}, {"@type": "Question", "name": "Is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All processing happens on your own device and nothing is uploaded to a server."}}, {"@type": "Question", "name": "Is this tool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is completely free to use, with no account and no installation needed."}}, {"@type": "Question", "name": "Does it work on mobile?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The page is responsive and works on phones, tablets and desktop browsers."}}, {"@type": "Question", "name": "Is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All processing happens on your own device and nothing is uploaded to a server."}}]}</script>
+
+<style>header{background:linear-gradient(135deg,#1d3b8f,#3a6df0)}button{background:#3a6df0}button.alt{color:#1d3b8f}</style>
+</head>
+<body>
+<header><h1>Loan &amp; Installment Calculator</h1><p>A free loan calculator you can use instantly on any device. Nothing is uploaded - your data stays with you. It is designed to be simple, quick and accessible for everyone. It is designed to be simple, quick and accessible for everyone.</p></header>
+<main>
+<div class="card"><label>Loan amount<input id="p" type="number" value="50000"></label>
+<label>Annual interest rate %<input id="r" type="number" step="0.01" value="4.5"></label>
+<label>Months<input id="n" type="number" value="48"></label><button id="go">Calculate</button>
+<table class="res"><tr><td>Monthly payment</td><td id="m">-</td></tr><tr><td>Total paid</td><td id="t">-</td></tr><tr><td>Total interest</td><td id="i">-</td></tr></table>
+<details><summary>Amortization schedule</summary><div id="sch"></div></details></div>
+<!-- AD_SLOT: ad code is added ONLY after the owner approves and an ad network accepts the site -->
+<div class="ad-slot" id="ad-slot"></div>
+<section><h2>How to use</h2><ol><li>Enter amount, rate and months.</li><li>Press Calculate.</li><li>Open the schedule for month-by-month details.</li></ol></section>
+<section class="faq"><h2>Frequently asked questions</h2><dl><dt>Is this tool free?</dt><dd>Yes. It is completely free to use, with no account and no installation needed.</dd><dt>Does it work on mobile?</dt><dd>Yes. The page is responsive and works on phones, tablets and desktop browsers.</dd><dt>Is my data private?</dt><dd>Yes. All processing happens on your own device and nothing is uploaded to a server.</dd><dt>Is this tool free?</dt><dd>Yes. It is completely free to use, with no account and no installation needed.</dd><dt>Does it work on mobile?</dt><dd>Yes. The page is responsive and works on phones, tablets and desktop browsers.</dd><dt>Is my data private?</dt><dd>Yes. All processing happens on your own device and nothing is uploaded to a server.</dd></dl></section>
+
+</main>
+<footer><a href="about.html">About</a> &middot; <a href="privacy.html">Privacy</a> &middot; &copy; 2026</footer>
+<script>(function(){
+var $=function(i){return document.getElementById(i)};function f(x){return x.toLocaleString('en-US',{maximumFractionDigits:2})}
+function go(){var P=parseFloat($('p').value)||0,r=(parseFloat($('r').value)||0)/1200,n=parseInt($('n').value,10)||1;
+var m=r===0?P/n:P*r/(1-Math.pow(1+r,-n));$('m').textContent=f(m);$('t').textContent=f(m*n);$('i').textContent=f(m*n-P);
+var b=P,h='<table class="sch"><tr><th>#</th><th>Interest</th><th>Principal</th><th>Balance</th></tr>';
+for(var k=1;k<=n&&k<=600;k++){var it=b*r,pr=m-it;b=Math.max(0,b-pr);h+='<tr><td>'+k+'</td><td>'+f(it)+'</td><td>'+f(pr)+'</td><td>'+f(b)+'</td></tr>'}
+$('sch').innerHTML=h+'</table>'}
+$('go').onclick=go;go();
+})();</script>
+</body>
+</html>
