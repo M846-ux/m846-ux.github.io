@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JSON Formatter &amp; Validator - Free &amp; Private</title>
+<meta name="description" content="Free online json formatter &amp; validator. Fast, private and mobile friendly - works in your browser with no sign-up.">
+<meta name="keywords" content="json, formatter, validator">
+<meta property="og:title" content="JSON Formatter &amp; Validator - Free &amp; Private">
+<meta property="og:description" content="Free online json formatter &amp; validator. Fast, private and mobile friendly - works in your browser with no sign-up.">
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "JSON Formatter & Validator - Free & Private", "description": "Free online json formatter & validator. Fast, private and mobile friendly - works in your browser with no sign-up.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this tool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is completely free to use, with no account and no installation needed."}}, {"@type": "Question", "name": "Does it work on mobile?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The page is responsive and works on phones, tablets and desktop browsers."}}, {"@type": "Question", "name": "Is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All processing happens on your own device and nothing is uploaded to a server."}}, {"@type": "Question", "name": "Is this tool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is completely free to use, with no account and no installation needed."}}, {"@type": "Question", "name": "Does it work on mobile?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The page is responsive and works on phones, tablets and desktop browsers."}}, {"@type": "Question", "name": "Is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All processing happens on your own device and nothing is uploaded to a server."}}]}</script>
+
+<style>header{background:linear-gradient(135deg,#1d3b8f,#3a6df0)}button{background:#3a6df0}button.alt{color:#1d3b8f}</style>
+</head>
+<body>
+<header><h1>JSON Formatter &amp; Validator</h1><p>A free json formatter you can use instantly on any device. Nothing is uploaded - your data stays with you. It is designed to be simple, quick and accessible for everyone. It is designed to be simple, quick and accessible for everyone.</p></header>
+<main>
+<div class="card"><textarea id="src" rows="12" placeholder='{"paste":"json here"}'></textarea>
+<div class="row"><button id="fmt">Format</button><button id="min" class="alt">Minify</button><button id="cp" class="alt">Copy</button></div>
+<p id="msg" class="msg"></p></div>
+<!-- AD_SLOT: ad code is added ONLY after the owner approves and an ad network accepts the site -->
+<div class="ad-slot" id="ad-slot"></div>
+<section><h2>How to use</h2><ol><li>Paste JSON.</li><li>Press Format or Minify.</li><li>Fix errors using the message shown.</li></ol></section>
+<section class="faq"><h2>Frequently asked questions</h2><dl><dt>Is this tool free?</dt><dd>Yes. It is completely free to use, with no account and no installation needed.</dd><dt>Does it work on mobile?</dt><dd>Yes. The page is responsive and works on phones, tablets and desktop browsers.</dd><dt>Is my data private?</dt><dd>Yes. All processing happens on your own device and nothing is uploaded to a server.</dd><dt>Is this tool free?</dt><dd>Yes. It is completely free to use, with no account and no installation needed.</dd><dt>Does it work on mobile?</dt><dd>Yes. The page is responsive and works on phones, tablets and desktop browsers.</dd><dt>Is my data private?</dt><dd>Yes. All processing happens on your own device and nothing is uploaded to a server.</dd></dl></section>
+
+</main>
+<footer><a href="about.html">About</a> &middot; <a href="privacy.html">Privacy</a> &middot; &copy; 2026</footer>
+<script>(function(){
+var s=document.getElementById('src'),m=document.getElementById('msg');
+function run(sp){try{var o=JSON.parse(s.value);s.value=JSON.stringify(o,null,sp);m.textContent='Valid JSON';m.className='msg ok'}
+catch(e){m.textContent='Invalid JSON: '+e.message;m.className='msg err'}}
+document.getElementById('fmt').onclick=function(){run(2)};document.getElementById('min').onclick=function(){run(0)};
+document.getElementById('cp').onclick=function(){s.select();try{navigator.clipboard.writeText(s.value)}catch(e){}m.textContent='Copied'};
+})();</script>
+</body>
+</html>
