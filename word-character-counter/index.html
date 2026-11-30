@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word &amp; Character Counter - Free &amp; Private</title>
+<meta name="description" content="Free online word &amp; character counter. Fast, private and mobile friendly - works in your browser with no sign-up.">
+<meta name="keywords" content="word, counter, characters">
+<meta property="og:title" content="Word &amp; Character Counter - Free &amp; Private">
+<meta property="og:description" content="Free online word &amp; character counter. Fast, private and mobile friendly - works in your browser with no sign-up.">
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Word & Character Counter - Free & Private", "description": "Free online word & character counter. Fast, private and mobile friendly - works in your browser with no sign-up.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this tool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is completely free to use, with no account and no installation needed."}}, {"@type": "Question", "name": "Does it work on mobile?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The page is responsive and works on phones, tablets and desktop browsers."}}, {"@type": "Question", "name": "Is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All processing happens on your own device and nothing is uploaded to a server."}}, {"@type": "Question", "name": "Is this tool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is completely free to use, with no account and no installation needed."}}, {"@type": "Question", "name": "Does it work on mobile?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The page is responsive and works on phones, tablets and desktop browsers."}}, {"@type": "Question", "name": "Is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All processing happens on your own device and nothing is uploaded to a server."}}]}</script>
+
+<style>header{background:linear-gradient(135deg,#1d3b8f,#3a6df0)}button{background:#3a6df0}button.alt{color:#1d3b8f}</style>
+</head>
+<body>
+<header><h1>Word &amp; Character Counter</h1><p>A free word counter you can use instantly on any device. Nothing is uploaded - your data stays with you. It is designed to be simple, quick and accessible for everyone. It is designed to be simple, quick and accessible for everyone.</p></header>
+<main>
+<div class="card"><textarea id="txt" rows="10" placeholder="Paste or type your text..."></textarea>
+<div class="stats"><div><b id="w">0</b><span>Words</span></div><div><b id="c">0</b><span>Characters</span></div>
+<div><b id="cn">0</b><span>No spaces</span></div><div><b id="s">0</b><span>Sentences</span></div>
+<div><b id="p">0</b><span>Paragraphs</span></div><div><b id="rt">0 min</b><span>Reading time</span></div></div></div>
+<!-- AD_SLOT: ad code is added ONLY after the owner approves and an ad network accepts the site -->
+<div class="ad-slot" id="ad-slot"></div>
+<section><h2>How to use</h2><ol><li>Paste your text.</li><li>Read the live counts.</li><li>Edit until you hit your limit.</li></ol></section>
+<section class="faq"><h2>Frequently asked questions</h2><dl><dt>Is this tool free?</dt><dd>Yes. It is completely free to use, with no account and no installation needed.</dd><dt>Does it work on mobile?</dt><dd>Yes. The page is responsive and works on phones, tablets and desktop browsers.</dd><dt>Is my data private?</dt><dd>Yes. All processing happens on your own device and nothing is uploaded to a server.</dd><dt>Is this tool free?</dt><dd>Yes. It is completely free to use, with no account and no installation needed.</dd><dt>Does it work on mobile?</dt><dd>Yes. The page is responsive and works on phones, tablets and desktop browsers.</dd><dt>Is my data private?</dt><dd>Yes. All processing happens on your own device and nothing is uploaded to a server.</dd></dl></section>
+
+</main>
+<footer><a href="about.html">About</a> &middot; <a href="privacy.html">Privacy</a> &middot; &copy; 2026</footer>
+<script>(function(){
+var t=document.getElementById('txt');
+function u(){var v=t.value,words=(v.trim().match(/\S+/g)||[]).length;
+document.getElementById('w').textContent=words;document.getElementById('c').textContent=v.length;
+document.getElementById('cn').textContent=v.replace(/\s/g,'').length;
+document.getElementById('s').textContent=(v.match(/[^.!?\n]+[.!?]+/g)||[]).length;
+document.getElementById('p').textContent=v.split(/\n\s*\n/).filter(function(x){return x.trim()}).length;
+document.getElementById('rt').textContent=Math.max(0,Math.ceil(words/200))+' min'}
+t.addEventListener('input',u);u();
+})();</script>
+</body>
+</html>
