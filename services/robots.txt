@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://m846-ux.github.io/services/sitemap.xml
