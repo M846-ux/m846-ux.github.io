@@ -1,0 +1,15 @@
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,"Segoe UI",system-ui,Arial,sans-serif;background:#f6f7fb;color:#1c2430;line-height:1.8}
+header{color:#fff;padding:42px 18px;text-align:center}header h1{margin:0;font-size:2rem}header p{margin:6px 0 0;opacity:.95}
+main{max-width:900px;margin:0 auto;padding:18px}.card{background:#fff;border-radius:16px;padding:20px;margin:14px 0;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+h2{margin:0 0 10px;font-size:1.3rem}.en{direction:ltr;text-align:left;color:#5b6577;font-size:.95rem}
+ul.svc{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}ul.svc li{background:#f2f4fa;border-radius:12px;padding:12px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}.btn{display:inline-block;padding:12px 20px;border-radius:12px;color:#fff;text-decoration:none;font-weight:700;border:0;cursor:pointer;font:inherit}
+.wa{background:#1ea952}.call{background:#33415c}.map{background:#5b6577}
+.demo{background:#fff4d6;border:2px dashed #e0a800;color:#6b4e00;padding:10px;text-align:center;font-weight:700}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.price .card{text-align:center;margin:0}.price b{font-size:1.8rem;display:block}
+dt{font-weight:700;margin-top:10px}footer{text-align:center;color:#6b7280;padding:24px;font-size:.9rem}footer a{color:inherit}
+#chat{position:fixed;bottom:18px;left:18px;z-index:9;width:340px;max-width:calc(100vw - 36px)}#chatbox{display:none;background:#fff;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.2);overflow:hidden}
+#chatlog{height:300px;overflow:auto;padding:10px;background:#f6f7fb}.m{margin:6px 0;padding:8px 12px;border-radius:12px;max-width:85%;white-space:pre-line}.m.b{background:#fff;border:1px solid #e3e7ef}.m.u{background:#dcf2e3;margin-inline-start:auto}
+#chatform{display:flex;border-top:1px solid #e3e7ef}#chatin{flex:1;border:0;padding:12px;font:inherit}#chatsend{border:0;background:#1ea952;color:#fff;padding:0 16px;font:inherit;cursor:pointer}
+#chatq{display:flex;flex-wrap:wrap;gap:6px;padding:8px;border-top:1px solid #eef1f6}#chatq button{border:1px solid #cfd8e6;background:#fff;border-radius:20px;padding:4px 10px;cursor:pointer;font:inherit;font-size:.85rem}
+#chatopen{float:left;background:#1ea952;color:#fff;border:0;border-radius:30px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.2)}
