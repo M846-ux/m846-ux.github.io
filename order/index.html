@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اطلب موقعًا لمحلك — اختر باقتك | عيسى</title>
+<meta name="description" content="اختر نوع نشاطك والباقة والإضافات وطريقة التسليم والدفع، واعرف السعر النهائي فورًا، ثم أرسل طلبك بضغطة.">
+<meta property="og:title" content="اطلب موقعًا لمحلك — عيسى"><link rel="canonical" href="https://m846-ux.github.io/order/">
+<style>*{box-sizing:border-box}body{margin:0;font-family:Tahoma,"Segoe UI",system-ui,Arial,sans-serif;background:#f3f5fa;color:#1c2430;line-height:1.7;padding-bottom:90px}
+header{background:linear-gradient(135deg,#123a7a,#229ED9);color:#fff;text-align:center;padding:34px 16px}header h1{margin:0;font-size:1.8rem}header p{margin:6px 0 0;opacity:.95}
+main{max-width:860px;margin:0 auto;padding:14px}.step{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.step h2{margin:0 0 12px;font-size:1.15rem}.step h2 span{display:inline-block;background:#229ED9;color:#fff;border-radius:50%;width:28px;height:28px;text-align:center;line-height:28px;margin-inline-end:8px;font-size:.95rem}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}.opt{position:relative;border:2px solid #dfe5ef;border-radius:14px;padding:12px;cursor:pointer;background:#fbfcfe;display:block}
+.opt input{position:absolute;opacity:0}.opt.on{border-color:#229ED9;background:#eaf6fd;box-shadow:0 0 0 3px rgba(34,158,217,.15)}.opt b{display:block}.opt .pr{color:#0b6b3a;font-weight:700}
+.opt ul{margin:6px 0 0;padding-inline-start:18px;font-size:.9rem;color:#4a5568}.pk b.big{font-size:1.5rem;color:#123a7a}
+label.f{display:block;margin:8px 0 4px;font-weight:700}input.t,select,textarea{width:100%;padding:11px;border:2px solid #dfe5ef;border-radius:12px;font:inherit;background:#fff}
+textarea{min-height:70px}.err{color:#b42318;font-weight:700;display:none;margin-top:8px}.sum{white-space:pre-line;background:#f6f8fc;border-radius:12px;padding:12px}
+.tot{font-size:1.4rem;font-weight:700;color:#0b6b3a}.btn{display:inline-block;border:0;border-radius:12px;padding:13px 20px;font:inherit;font-weight:700;color:#fff;cursor:pointer;text-decoration:none;margin:6px 4px}
+.tg{background:#229ED9}.wa{background:#1ea952}.pay{background:#0b6b3a}.cp{background:#5b6577}.note{font-size:.9rem;color:#5b6577}
+#bar{position:fixed;bottom:0;left:0;right:0;background:#123a7a;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;z-index:5}
+#bar b{font-size:1.25rem}#bar a{background:#fff;color:#123a7a;border-radius:10px;padding:9px 16px;text-decoration:none;font-weight:700}
+.safe{background:#eefaf2;border:1px solid #bfe8cc;border-radius:12px;padding:10px;margin-top:10px;font-size:.92rem}footer{text-align:center;color:#6b7280;padding:20px;font-size:.9rem}</style></head><body>
+<header><h1>اطلب موقعك الآن 🛒</h1><p>اختر ما تريد، واعرف السعر النهائي فورًا، ثم أرسل طلبك بضغطة واحدة</p></header>
+<main>
+<section class="step"><h2><span>1</span>ما نوع نشاطك؟</h2><div class="opts" id="o_t"></div></section>
+<section class="step"><h2><span>2</span>اختر الباقة</h2><div class="opts" id="o_p"></div></section>
+<section class="step"><h2><span>3</span>إضافات اختيارية</h2><div class="opts" id="o_x"></div></section>
+<section class="step"><h2><span>4</span>التسليم</h2><div class="opts" id="o_s"></div>
+<label class="f" for="o_e">إمارتك</label><select id="o_e"></select>
+<label class="f">أين تريد استلام رابط موقعك؟</label><div class="opts" id="o_r"></div></section>
+<section class="step"><h2><span>5</span>بياناتك</h2>
+<label class="f" for="o_name">اسمك *</label><input class="t" id="o_name" autocomplete="name">
+<label class="f" for="o_biz">اسم المحل *</label><input class="t" id="o_biz">
+<label class="f" for="o_phone">رقم الجوال *</label><input class="t" id="o_phone" inputmode="tel" placeholder="05xxxxxxxx" dir="ltr">
+<label class="f" for="o_email">البريد الإلكتروني (اختياري)</label><input class="t" id="o_email" type="email" dir="ltr">
+<label class="f" for="o_notes">ملاحظات (ألوان تحبها، مواقع أعجبتك...)</label><textarea id="o_notes"></textarea>
+<p class="err" id="o_err">⚠️ اكتب اسمك واسم المحل ورقم جوال صحيح.</p></section>
+<section class="step"><h2><span>6</span>طريقة الدفع</h2><div class="opts" id="o_m"></div></section>
+<section class="step" id="summary"><h2><span>7</span>ملخص طلبك</h2><div class="sum" id="o_sum"></div>
+<p>المجموع: <span class="tot" id="o_tot"></span></p><p id="o_now"></p>
+<div><a id="o_send_tg" class="btn tg" href="#" target="_blank" rel="noopener">✈️ أرسل الطلب عبر تيليجرام</a><a id="o_send_wa" class="btn wa" href="#" target="_blank" rel="noopener" style="display:none">أرسل الطلب عبر واتساب</a><button id="o_copy" class="btn cp" type="button">📋 انسخ تفاصيل الطلب</button></div>
+<p id="o_done" style="display:none" class="safe">✅ نسخنا تفاصيل طلبك. في المحادثة اضغط <b>Start</b> ثم <b>ألصق</b> البيانات وأرسلها.</p>
+<h3>الدفع</h3><div class="safe">💳 سيصلك رابط دفع آمن في المحادثة بعد تأكيد الطلب. لا نطلب بيانات بطاقتك أبدًا.</div></section>
+<p class="note">الأسعار بالدرهم الإماراتي. الدومين الخاص اختياري ويُدفع سنويًا لشركة الدومين. لا توجد رسوم استضافة شهرية.</p>
+<p><a href="../">← الصفحة الرئيسية</a></p>
+</main>
+<div id="bar"><span>المجموع: <b id="bar_tot"></b></span><a href="#summary">إتمام الطلب ←</a></div>
+<footer>&copy; عيسى</footer>
+<script>(function(){var D={"cat": {"types": ["مطعم / كافيه", "صالون / حلاقة", "محل / متجر", "خدمات / صيانة", "عيادة / مركز", "نشاط آخر"], "packages": [{"name": "أساسية", "price": 499.0, "items": ["صفحة واحدة مرتبة", "زر تواصل واتصال", "خريطة موقع المحل", "مناسب للجوال"]}, {"name": "قياسية", "price": 899.0, "items": ["كل ما في الأساسية", "عدة أقسام", "منيو أو قائمة خدمات بالأسعار", "عربي وإنجليزي"]}, {"name": "مميزة", "price": 1499.0, "items": ["كل ما في القياسية", "دومين باسمك للسنة الأولى", "تعديلات لمدة شهر", "تحسين للظهور في Google"]}], "extras": [{"name": "تصميم شعار بسيط", "price": 150.0}, {"name": "صفحة إضافية", "price": 100.0}, {"name": "نموذج حجز مواعيد", "price": 150.0}, {"name": "معرض صور", "price": 100.0}, {"name": "دومين باسم محلك لسنة (يُدفع لشركة الدومين)", "price": 60.0}, {"name": "تعديلات لمدة 3 أشهر", "price": 200.0}], "speeds": [{"name": "عادي — خلال 3 أيام عمل", "price": 0.0}, {"name": "سريع — خلال 1 يوم عمل", "price": 150.0}], "emirates": ["أبوظبي", "دبي", "الشارقة", "عجمان", "أم القيوين", "رأس الخيمة", "الفجيرة", "خارج الإمارات"], "receive": ["تيليجرام", "واتساب", "البريد الإلكتروني"], "plans": [{"name": "دفع كامل المبلغ الآن", "pct": 100}, {"name": "عربون 50% الآن والباقي عند التسليم", "pct": 50}, {"name": "أدفع بعد رؤية النموذج المجاني", "pct": 0}]}, "tg": "https://t.me/Easa_123_bot", "wa": "971552202249"},C=D.cat,sel={t:0,p:1,s:0,r:0,m:2,e:1,x:0};
+var ref=(function(){var a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',r='';for(var i=0;i<5;i++){r+=a.charAt(Math.floor(Math.random()*a.length))}return r})();
+function $(i){return document.getElementById(i)}function f(n){return (Math.round(n*100)/100).toString()}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function group(id,key,items,render){var h='';for(var i=0;i<items.length;i++){h+='<label class="opt'+(sel[key]===i?' on':'')+'"><input type="radio" name="'+key+'" value="'+i+'"'+(sel[key]===i?' checked':'')+'>'+render(items[i],i)+'</label>'}
+ $(id).innerHTML=h;var ins=$(id).querySelectorAll('input');for(var j=0;j<ins.length;j++){ins[j].onchange=function(){sel[key]=parseInt(this.value,10);draw()}}}
+function extras(){var h='';for(var i=0;i<C.extras.length;i++){var on=(sel.x>>i)&1;h+='<label class="opt'+(on?' on':'')+'"><input type="checkbox" value="'+i+'"'+(on?' checked':'')+'><b>'+esc(C.extras[i].name)+'</b><span class="pr">+'+f(C.extras[i].price)+' درهم</span></label>'}
+ $('o_x').innerHTML=h||'<p class="note">لا توجد إضافات حاليًا.</p>';var ins=$('o_x').querySelectorAll('input');for(var j=0;j<ins.length;j++){ins[j].onchange=function(){sel.x^=(1<<parseInt(this.value,10));draw()}}}
+function calc(){var pk=C.packages[sel.p],tot=pk.price,L=['نوع النشاط: '+C.types[sel.t],'الباقة: '+pk.name+' — '+f(pk.price)+' درهم'];
+ for(var i=0;i<C.extras.length;i++){if((sel.x>>i)&1){tot+=C.extras[i].price;L.push('إضافة: '+C.extras[i].name+' — '+f(C.extras[i].price)+' درهم')}}
+ var sp=C.speeds[sel.s];tot+=sp.price;L.push('التسليم: '+sp.name+(sp.price?' (+'+f(sp.price)+' درهم)':''));L.push('الإمارة: '+C.emirates[sel.e]);
+ L.push('استلام رابط الموقع عبر: '+C.receive[sel.r]);var pl=C.plans[sel.m];L.push('طريقة الدفع: '+pl.name);return {L:L,tot:tot,now:Math.round(tot*pl.pct)/100}}
+function code(){return 'o_'+ref+'_'+sel.t+sel.p+sel.s+sel.r+sel.m+sel.e+'_'+sel.x.toString(16)}
+function info(){return {n:$('o_name').value.trim(),b:$('o_biz').value.trim(),ph:$('o_phone').value.trim(),em:$('o_email').value.trim(),no:$('o_notes').value.trim()}}
+function text(){var c=calc(),i=info(),t='طلب موقع — رقم '+ref+'\n'+c.L.join('\n')+'\nالمجموع: '+f(c.tot)+' درهم'+(c.now>0?'\nالمطلوب الآن: '+f(c.now)+' درهم':'');
+ t+='\n\nالاسم: '+i.n+'\nاسم المحل: '+i.b+'\nالجوال: '+i.ph+(i.em?'\nالبريد: '+i.em:'')+(i.no?'\nملاحظات: '+i.no:'');return t}
+function valid(){var i=info(),ok=i.n.length>1&&i.b.length>1&&/^[+0-9 ()-]{7,20}$/.test(i.ph);$('o_err').style.display=ok?'none':'block';if(!ok){$('o_name').scrollIntoView({behavior:'smooth',block:'center'})}return ok}
+function copy(t){try{if(navigator.clipboard){navigator.clipboard.writeText(t);return}}catch(e){}var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
+function draw(){group('o_t','t',C.types,function(n){return '<b>'+esc(n)+'</b>'});
+ group('o_p','p',C.packages,function(k){var li='';for(var i=0;i<k.items.length;i++){li+='<li>'+esc(k.items[i])+'</li>'}return '<span class="pk"><b>'+esc(k.name)+'</b><b class="big">'+f(k.price)+' درهم</b></span><ul>'+li+'</ul>'});
+ extras();group('o_s','s',C.speeds,function(k){return '<b>'+esc(k.name)+'</b><span class="pr">'+(k.price?'+'+f(k.price)+' درهم':'بدون رسوم')+'</span>'});
+ group('o_r','r',C.receive,function(n){return '<b>'+esc(n)+'</b>'});
+ group('o_m','m',C.plans,function(k){return '<b>'+esc(k.name)+'</b>'});
+ var c=calc();$('o_sum').textContent='رقم الطلب: '+ref+'\n'+c.L.join('\n');$('o_tot').textContent=f(c.tot)+' درهم';$('bar_tot').textContent=f(c.tot)+' درهم';
+ $('o_now').textContent=c.now>0?('المطلوب دفعه الآن: '+f(c.now)+' درهم'):'لا تدفع شيئًا الآن — نجهّز النموذج أولًا وتدفع فقط إذا أعجبك.';
+ var pb=$('o_pay');if(pb){pb.style.display=c.now>0?'inline-block':'none';pb.textContent='💳 ادفع '+f(c.now)+' درهم بأمان'}}
+var sel_e=$('o_e');for(var i=0;i<C.emirates.length;i++){var op=document.createElement('option');op.value=i;op.textContent=C.emirates[i];sel_e.appendChild(op)}
+sel_e.value=sel.e;sel_e.onchange=function(){sel.e=parseInt(this.value,10);draw()};
+if(D.tg){$('o_send_tg').onclick=function(e){if(!valid()){e.preventDefault();return}copy(text());this.href=D.tg+'?start='+code();$('o_done').style.display='block'}}
+if(D.wa){$('o_send_wa').onclick=function(e){if(!valid()){e.preventDefault();return}this.href='https://wa.me/'+D.wa+'?text='+encodeURIComponent(text());$('o_done').style.display='block'}}
+$('o_copy').onclick=function(){if(valid()){copy(text());this.textContent='✅ تم النسخ'}};
+draw()})();</script>
+</body></html>
